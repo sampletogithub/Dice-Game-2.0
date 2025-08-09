@@ -1,0 +1,1 @@
+You can create a simple dice game using HTML, CSS, and JavaScript, and then host it using GitHub Pages. In your README.md, include a link to the live game. For example, the Pig Game is a dice game built with JavaScript and hosted on GitHub Pages.
